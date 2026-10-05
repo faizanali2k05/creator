@@ -1,0 +1,5 @@
+[workspace]
+members = ["app"]
+exclude = ["util-v1", "util-v2"]
+resolver = "2"
+

@@ -1,0 +1,8 @@
+[package]
+name = "fixture-proc-macro-consumer"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+fixture-proc-macro = { path = "../macro" }
+

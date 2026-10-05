@@ -1,0 +1,9 @@
+[package]
+name = "fixture-duplicate-app"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+old-util = { package = "fixture-duplicate-util", path = "../util-v1" }
+new-util = { package = "fixture-duplicate-util", path = "../util-v2" }
+
